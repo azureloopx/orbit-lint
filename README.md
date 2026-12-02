@@ -1,2 +1,5 @@
 # orbit-lint
-Lightweight Rust utilities and helpers (orbit-lint)
+
+Lightweight `Rust` utilities maintained by @azureloopx.
+
+- Focus: Simplifying legacy codebases one pull request at a time.
